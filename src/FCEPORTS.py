@@ -37,22 +37,14 @@ lbl_title.grid(
     sticky=tk.W+tk.E)
 ###############################################################################
 ###############################################################################
-# PARAMETROS A SEREM INFORMADOS
-lbl_paramentros_local = tk.Label(
-    app, 
-    text = 'PARÂMETROS DA ESTACA E DO LOCAL',
-    font = ('Times New Roman', 11, 'bold')
-    )
-lbl_paramentros_local.grid(row=1, column=0, columnspan=2 , sticky=tk.W+tk.E, padx=5, pady=5)
-###############################################################################
 ###############################################################################
 # STATUS BAR
 statusbar = tk.Label(app, text="Criado por Adilson José Pereira Junior <adilsonjpj@protonmail.com>", bd=1, relief=tk.SUNKEN)
 statusbar.grid(row=10, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
 ###############################################################################
 # BOTAO PARA ONDAS
-btn_ondas = tk.Button(app, text = 'ONDAS')
-btn_ondas.grid(row=1, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
+#btn_ondas = tk.Button(app, text = 'ONDAS')
+#btn_ondas.grid(row=1, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
 # BOTAO PARA ESTACAS
 btn_estacas = tk.Button(app, text = 'ESTACAS', command=lambda:estacas_gui(app))
 btn_estacas.grid(row=2, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
@@ -63,8 +55,8 @@ btn_obstaculos.grid(row=3, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pa
 btn_correntes = tk.Button(app, text = 'CORRENTES', command=lambda:correntes_gui(app))
 btn_correntes.grid(row=4, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
 # BOTAO PARA DEFENSAS
-btn_atracacao = tk.Button(app, text = 'ATRACAÇÃO/DEFENSAS', command=lambda:defensas_gui(app))
-btn_atracacao.grid(row=5, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
+#btn_atracacao = tk.Button(app, text = 'ATRACAÇÃO/DEFENSAS', command=lambda:defensas_gui(app))
+#btn_atracacao.grid(row=5, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
 
 
 app.mainloop()

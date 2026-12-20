@@ -108,7 +108,7 @@ def onda_estaca_max_gui(win):
     ###############################################################################
     ###############################################################################
     # STATUS BAR
-    statusbar = tk.Label(app, text="Criado por Adilson José Pereira Junior <adilsonjpj@protonmail.com>", bd=1, relief=tk.SUNKEN)
+    statusbar = tk.Label(app, text="Criado por Adilson José Pereira Junior <adilson.ajpj@gmail.com>", bd=1, relief=tk.SUNKEN)
     statusbar.grid(row=12, column=0, columnspan=3 , sticky=tk.W+tk.E, padx=5, pady=5)
     ###############################################################################
     # DESENHO DA ESTACA
